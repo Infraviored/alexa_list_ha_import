@@ -12,7 +12,7 @@ Scrapes your Amazon Alexa Shopping List page and adds items into Home Assistant'
 
 ## Watch in action
 
-[![Watch Demo Video](thumbnail.png)](https://github.com/user-attachments/assets/4309537c-8628-44b2-b617-1557783dea34)
+[![Watch Demo Video](thumbnail.png)](https://github.com/Infraviored/alexa_list_ha_import/raw/main/alexa_shopping_list_scraper/demo.mp4)
 
 ---
 
