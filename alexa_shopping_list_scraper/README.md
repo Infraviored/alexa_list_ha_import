@@ -12,7 +12,7 @@ Scrapes your Amazon Alexa Shopping List page and adds items into Home Assistant'
 
 ## Watch in action
 
-[![Watch Demo Video](thumbnail.png)](https://github.com/Infraviored/alexa_list_ha_import/raw/main/alexa_shopping_list_scraper/demo.mp4)
+[![Watch Demo Video](thumbnail.png)](https://github.com/Infraviored/ha-toolshed/raw/main/alexa_shopping_list_scraper/demo.mp4)
 
 ---
 
@@ -123,7 +123,7 @@ The add-on automatically builds the correct sign-in URL based on your `Amazon_Re
    Path: `/addon_configs/local_alexa_shopping_list_scraper/Blueprint_Import-Alexa-Shoppinglist.yaml`  
    
    Or use the blueprint importer with GitHub URL:  
-   [![Open your Home Assistant instance and show the blueprint import dialog with a specific blueprint pre-filled.](https://my.home-assistant.io/badges/blueprint_import.svg)](https://my.home-assistant.io/redirect/blueprint_import/?blueprint_url=https%3A//github.com/Infraviored/alexa_list_ha_import/blob/main/alexa_shopping_list_scraper/Blueprint_Import-Alexa-Shoppinglist.yaml)
+   [![Open your Home Assistant instance and show the blueprint import dialog with a specific blueprint pre-filled.](https://my.home-assistant.io/badges/blueprint_import.svg)](https://my.home-assistant.io/redirect/blueprint_import/?blueprint_url=https%3A//github.com/Infraviored/ha-toolshed/blob/main/alexa_shopping_list_scraper/Blueprint_Import-Alexa-Shoppinglist.yaml)
 
 2. Create a webhook trigger inside the blueprint
 
