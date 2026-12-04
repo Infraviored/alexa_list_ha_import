@@ -3,7 +3,7 @@ name: Claude at Home
 version: "1.5.3"
 slug: claude-at-home
 description: Persistent Claude Code session with an ingress-only web terminal in your sidebar
-url: "https://github.com/Infraviored/claude-at-home"
+url: "https://github.com/Infraviored/ha-toolshed"
 arch:
   - aarch64
   - amd64

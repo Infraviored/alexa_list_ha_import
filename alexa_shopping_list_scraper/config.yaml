@@ -3,7 +3,7 @@ description: "The project scrapes the Amazon Shopping List page and add the item
 version: "2.2.4"
 slug: "alexa_shopping_list_scraper"
 init: false
-url: "https://github.com/Infraviored/alexa_list_ha_import"
+url: "https://github.com/Infraviored/ha-toolshed"
 arch:
   - armhf
   - armv7
