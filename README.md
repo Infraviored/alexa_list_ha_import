@@ -2,22 +2,18 @@
 
 [![Open your Home Assistant instance and show the add add-on repository dialog with a specific repository URL pre-filled.](https://my.home-assistant.io/badges/supervisor_add_addon_repository.svg)](https://my.home-assistant.io/redirect/supervisor_add_addon_repository/?repository_url=https%3A%2F%2Fgithub.com%2FInfraviored%2Fha-toolshed)
 
-Home Assistant add-ons for the smart home tinkerer. Add this repository once
-(button above, or **Settings → Add-ons → Add-on Store → ⋮ → Repositories** with
-`https://github.com/Infraviored/ha-toolshed`) and every add-on below shows up in the store.
+Home Assistant add-ons by Infraviored. Add the repository once with the button above,
+then install any add-on from the store.
+
+<sub>Manual route: **Settings → Add-ons → Add-on Store → ⋮ → Repositories**, then paste
+`https://github.com/Infraviored/ha-toolshed`.</sub>
 
 ## Add-ons
 
-<table style="border: none; border-collapse: collapse;">
-  <tr>
-    <td style="border: none; padding-right: 15px;"><img src="claude-at-home/logo.png" alt="Claude at Home Logo" width="128" height="128"></td>
-    <td style="border: none; vertical-align: top;"><strong><a href="claude-at-home/README.md">Claude at Home</a></strong><br>Claude Code inside Home Assistant: a persistent session in your sidebar that reads and edits your real configuration.</td>
-  </tr>
-  <tr>
-    <td style="border: none; padding-right: 15px;"><img src="alexa_shopping_list_scraper/logo.png" alt="Alexa Shopping List Scraper Logo" width="128" height="128"></td>
-    <td style="border: none; vertical-align: top;"><strong><a href="alexa_shopping_list_scraper/README.md">Alexa Shopping List Scraper</a></strong><br>Imports your Alexa shopping list into Home Assistant.</td>
-  </tr>
-</table>
+| | Add-on | What it does |
+|:-:|---|---|
+| <img src="claude-at-home/icon.png" alt="" width="96" height="96"> | **[Claude at Home](claude-at-home/README.md)** | Claude Code in your sidebar, editing your real configuration. |
+| <img src="alexa_shopping_list_scraper/icon.png" alt="" width="96" height="96"> | **[Alexa Shopping List Scraper](alexa_shopping_list_scraper/README.md)** | Imports your Alexa shopping list into Home Assistant. |
 
 [![Watch Demo Video](alexa_shopping_list_scraper/thumbnail.png)](https://github.com/Infraviored/ha-toolshed/raw/main/alexa_shopping_list_scraper/demo.mp4)
 
