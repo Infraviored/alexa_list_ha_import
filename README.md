@@ -15,7 +15,17 @@ then install any add-on from the store.
 | <img src="claude-at-home/icon.png" alt="" width="96" height="96"> | **[Claude at Home](claude-at-home/README.md)** | Claude Code in your sidebar, editing your real configuration. |
 | <img src="alexa_shopping_list_scraper/icon.png" alt="" width="96" height="96"> | **[Alexa Shopping List Scraper](alexa_shopping_list_scraper/README.md)** | Imports your Alexa shopping list into Home Assistant. |
 
-[![Watch Demo Video](alexa_shopping_list_scraper/thumbnail.png)](https://github.com/Infraviored/ha-toolshed/raw/main/alexa_shopping_list_scraper/demo.mp4)
+### Claude at Home
+
+[<img src="claude-at-home/in-action.png" alt="Claude at Home in the Home Assistant sidebar" width="420">](claude-at-home/README.md)
+
+A real session: Claude working through the Home Assistant sidebar. [More →](claude-at-home/README.md)
+
+### Alexa Shopping List Scraper
+
+[<img src="alexa_shopping_list_scraper/thumbnail.png" alt="Watch the demo video" width="420">](https://github.com/Infraviored/ha-toolshed/raw/main/alexa_shopping_list_scraper/demo.mp4)
+
+Click the picture to watch the demo video. [More →](alexa_shopping_list_scraper/README.md)
 
 ## Also by me
 

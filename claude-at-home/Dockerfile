@@ -57,5 +57,5 @@ RUN chmod +x \
 LABEL \
     org.opencontainers.image.title="Home Assistant App: Claude at Home" \
     org.opencontainers.image.description="Persistent Claude Code session with an ingress-only web terminal in your sidebar" \
-    org.opencontainers.image.source="https://github.com/Infraviored/claude-at-home" \
+    org.opencontainers.image.source="https://github.com/Infraviored/ha-toolshed" \
     org.opencontainers.image.licenses="MIT"
