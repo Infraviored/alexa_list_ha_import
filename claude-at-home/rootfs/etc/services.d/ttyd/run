@@ -1,0 +1,29 @@
+#!/usr/bin/with-contenv bashio
+# ==============================================================================
+# Web terminal attached to the main Claude session (claude-attach, which
+# waits for it and attaches again after leaving it).
+#
+# Binds inside the container only. This add-on does not use host
+# networking and publishes no ports, so the container's only interface is
+# on Supervisor's internal Docker network — the sole way in is HA's
+# authenticated ingress proxy. No LAN exposure, no SSH daemon.
+#
+# Note: do NOT add `-i hassio` here. That interface exists only in the
+# host network namespace, so on a non-host-network app the bind fails and
+# ingress can never reach ttyd.
+# ==============================================================================
+set -u
+
+# bashio renamed its add-on helpers to `app` when HA renamed the concept;
+# which name exists depends on the base image's bashio version.
+if declare -F bashio::app.ingress_port >/dev/null 2>&1; then
+    INGRESS_PORT="$(bashio::app.ingress_port)"
+else
+    INGRESS_PORT="$(bashio::addon.ingress_port)"
+fi
+
+bashio::log.info "Starting web terminal on ingress port ${INGRESS_PORT}..."
+exec ttyd \
+    -p "${INGRESS_PORT}" \
+    --writable \
+    /usr/bin/claude-attach

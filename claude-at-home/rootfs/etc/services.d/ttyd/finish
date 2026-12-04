@@ -1,0 +1,5 @@
+#!/usr/bin/env bashio
+# ==============================================================================
+# Always let s6 restart the web terminal. It must never halt the container.
+# ==============================================================================
+bashio::log.info "Web terminal exited (${1}) — restarting."
