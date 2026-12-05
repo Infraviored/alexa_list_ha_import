@@ -1,7 +1,7 @@
 # https://developers.home-assistant.io/docs/apps/configuration#app-configuration
 name: Claude at Home
-version: "1.5.3"
-slug: claude-at-home
+version: "1.6.0"
+slug: claude_at_home
 description: Persistent Claude Code session with an ingress-only web terminal in your sidebar
 url: "https://github.com/Infraviored/ha-toolshed"
 arch:

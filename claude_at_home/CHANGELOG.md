@@ -1,5 +1,12 @@
 # Changelog
 
+## 1.6.0
+
+- The app's slug is now `claude_at_home` (was `claude-at-home`), so both apps in
+  this repository use the same naming. Home Assistant treats a new slug as a new
+  app: install **Claude at Home** again from the store, copy your options over,
+  then uninstall the old one. Your Home Assistant configuration is not touched.
+
 ## 1.5.3
 
 - Opening the web terminal right while the supervision checks can no longer
